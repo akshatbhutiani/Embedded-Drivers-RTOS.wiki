@@ -5,5 +5,7 @@ This project contains device drivers that I developed as part of the CMPE244 (Em
 ### Features of the board:
 * Uses NXP LPC 408x/407x MCU
 * Uses ARM Cortex M4 processor with 96kB onboard flash memory, 512kB ROM
+* On board accelerometer, leds and switches
+* On board SD card that can be flashed through SPI bus.
 
 
